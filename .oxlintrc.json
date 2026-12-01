@@ -6,8 +6,7 @@
     "typescript",
     "unicorn",
     "import",
-    "promise",
-    "vitest"
+    "promise"
     // no react, no jsx-a11y, no nextjs
   ],
 
@@ -215,20 +214,10 @@
         "*.config.{js,ts,mjs,cjs}",
         "tsup.config.{js,ts}",
         "tsconfig*.json",
-        "vitest.config.{js,ts}",
         "rollup.config.{js,ts}"
       ],
       "rules": {
         "unicorn/no-anonymous-default-export": "off"
-      }
-    },
-    {
-      // Test files
-      "files": ["**/*.{test,spec}.{js,ts}", "**/__tests__/**", "**/test/**", "**/tests/**"],
-      "rules": {
-        "typescript/no-explicit-any": "off",
-        "no-unused-vars": "off",
-        "promise/always-return": "off"
       }
     },
     {
